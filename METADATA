@@ -7,10 +7,10 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/googleapis/google-auth-library-java.git"
+    version: "527ad4b52cfda9361de922dcf9014d591f3ad8ff"
+    closest_version: "v1.23.0"
     primary_source: true
   }
-  version: "v1.23.0"
   last_upgrade_date { year: 2024 month: 4 day: 5 }
   license_type: NOTICE
 }
-
